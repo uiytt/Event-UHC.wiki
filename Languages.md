@@ -2,7 +2,7 @@ Here are the current available languages :
 
 |Config | Name | Creator | Link |
 |-------|------|---------|------| 
-| en|English|uiytt|en.yml|
+| en|English|uiytt|[en.yml](https://github.com/uiytt/Event-UHC/blob/master/src/main/resources/languages/en.yml)|
 | fr|Français|uiytt|[fr.yml](https://github.com/uiytt/Event-UHC/blob/master/src/main/resources/languages/fr.yml)|
 
 
