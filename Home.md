@@ -7,14 +7,19 @@ This game is not for players who want a serious game, it's not a fair game but i
 
 If you don't know what an UHC is, you can find the rules here : UHC Rules
 
-For the list of events : EVENTS
+For the list of events : [**EVENTS**](https://github.com/uiytt/Event-UHC/wiki/List-of-Events)
 
-For the commands and the permissions : COMMANDS & PERMISSIONS
+For the commands and the permissions : [**COMMANDS & PERMISSIONS**](https://github.com/uiytt/Event-UHC/wiki/Commands-&-permissions)
 
-For the different languages available : LANGUAGES
+For the different languages available : [**LANGUAGES**](https://github.com/uiytt/Event-UHC/wiki/Languages)
 
 ### For more : 
 
 [**I HAVE AN ISSUE**](https://github.com/uiytt/Event-UHC/issues)
 
-HOW TO ADD MY OWN EVENT
+HOW TO ADD MY OWN EVENT (SOON) (but you can already ask for them in [HERE](https://github.com/uiytt/Event-UHC/issues)
+
+### I want to use the 1.8 PVP
+While this plugin was not made for 1.8, you can still use https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/
+<br>
+It's 95% like the pvp in 1.8
