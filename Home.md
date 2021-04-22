@@ -17,7 +17,7 @@ For the different languages available : [**LANGUAGES**](https://github.com/uiytt
 
 [**I HAVE AN ISSUE**](https://github.com/uiytt/Event-UHC/issues)
 
-HOW TO ADD MY OWN EVENT (SOON) (but you can already ask for them in [HERE](https://github.com/uiytt/Event-UHC/issues)
+HOW TO ADD MY OWN EVENT (SOON) (but you can already ask for them in [HERE](https://github.com/uiytt/Event-UHC/issues))
 
 ### I want to use the 1.8 PVP
 While this plugin was not made for 1.8, you can still use https://www.spigotmc.org/resources/oldcombatmechanics-disable-1-9-hit-cooldown.19510/
