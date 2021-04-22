@@ -30,7 +30,7 @@ So, Events like unbreakable blocks are made to appear only after the border star
 18. **No Damage By Mobs** : Mobs won't deal damage to players
 19. **No Gravity for Entities** : All entities spawning won't have any gravity
 20. **No Jump** : Players can't jump but they can use slabs to climb blocks
-21. **Other World **: Teleport players to the same coordinates in the nether, it also create an obsidian platform. At the end all players are teleported back. Players with lava at their coordinates will not be teleported.  
+21. **Other World**: Teleport players to the same coordinates in the nether, it also create an obsidian platform. At the end all players are teleported back. Players with lava at their coordinates will not be teleported.  
 22. **Popcorn** : Every 3 seconds, players are propelled in a random direction.
 23. **Raining mobs** : Mobs fall from the sky  
 24. **Random Inventory** : The inventory will randomly sort itself
@@ -48,7 +48,7 @@ So, Events like unbreakable blocks are made to appear only after the border star
 36. **Teleportation to others** : Players are randomly teleported to someone else.
 37. **Unbreakable blocks** : Players can't mine
 38. **Water is poison** : Players in water will take some damages
-39. **Weird biomes **: Biomes of random blocks (no ore or precious blocks) will appear
+39. **Weird biomes**: Biomes of random blocks (no ore or precious blocks) will appear
 40. **Weird fights** : Player can't use swords or bows
 41. **Wither middle** : Spawn one or more withers in the middle 
 
