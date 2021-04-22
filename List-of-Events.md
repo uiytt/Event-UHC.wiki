@@ -54,6 +54,6 @@ So, Events like unbreakable blocks are made to appear only after the border star
 
 ***
 ### Suggest events
-You can suggest event [HERE](https://github.com/uiytt/Event-UHC/issues)
+You can suggest an event [HERE](https://github.com/uiytt/Event-UHC/issues)
 <br>
 Not that they should not be too unfair, they should affect all players and they should be codable.
